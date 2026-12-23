@@ -33,8 +33,12 @@ let package = Package(
     .library(name: "CBORSerialization", targets: ["CBORSerialization"])
   ],
   dependencies: [
-    // TODO: Replace with the URL of the swift-cbor that builds for Embedded Swift.
-    .package(name: "swift-cbor", path: "../swift-cbor", traits: []),
+    // A fork, until brokenhandsio/swift-cbor builds for Embedded Swift.
+    .package(
+      url: "https://github.com/zunda-pixel/swift-cbor.git",
+      branch: "embedded",
+      traits: []
+    ),
     .package(
       url: "https://github.com/swiftlang/swift-serialization.git",
       .upToNextMinor(from: "0.1.2")

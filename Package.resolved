@@ -1,6 +1,15 @@
 {
-  "originHash" : "0f1cca880dd1ff67001009b78a696ffd69c328ee86de81895d0b0f716b59261d",
+  "originHash" : "bdb8cf830446ff48a40ef6db54a2e6d221d48e0176b9a4b1d211680f037b63d3",
   "pins" : [
+    {
+      "identity" : "swift-cbor",
+      "kind" : "remoteSourceControl",
+      "location" : "https://github.com/zunda-pixel/swift-cbor.git",
+      "state" : {
+        "branch" : "embedded",
+        "revision" : "142d9021ef5b01f019a48349a48efcbe35c67f54"
+      }
+    },
     {
       "identity" : "swift-serialization",
       "kind" : "remoteSourceControl",

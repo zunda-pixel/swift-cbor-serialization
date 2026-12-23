@@ -1,6 +1,6 @@
 # CBORSerialization
 
-Reads and writes [CBOR](https://www.rfc-editor.org/rfc/rfc8949) with [swift-serialization](https://github.com/swiftlang/swift-serialization), on top of [swift-cbor](https://github.com/brokenhandsio/swift-cbor).
+Reads and writes [CBOR](https://www.rfc-editor.org/rfc/rfc8949) with [swift-serialization](https://github.com/swiftlang/swift-serialization), on top of [swift-cbor](https://github.com/brokenhandsio/swift-cbor). For now it uses [a fork of swift-cbor](https://github.com/zunda-pixel/swift-cbor/tree/embedded) that builds for Embedded Swift.
 
 `Codable` does not exist in Embedded Swift. swift-serialization does, so this is the way to read CBOR into your own types there, in Wasm for example. It works the same in ordinary Swift.
 

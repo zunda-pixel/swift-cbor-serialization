@@ -12,7 +12,11 @@ let package = Package(
   ],
   dependencies: [
     .package(name: "swift-cbor-serialization", path: ".."),
-    .package(name: "swift-cbor", path: "../../swift-cbor", traits: []),
+    .package(
+      url: "https://github.com/zunda-pixel/swift-cbor.git",
+      branch: "embedded",
+      traits: []
+    ),
     .package(
       url: "https://github.com/swiftlang/swift-serialization.git",
       .upToNextMinor(from: "0.1.2")
